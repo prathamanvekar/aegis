@@ -1,16 +1,93 @@
-# React + Vite
+# AEGIS 🛡️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Guardian for your LLMs** — A secure, production-ready LLM proxy with built-in security layers.
 
-Currently, two official plugins are available:
+AEGIS protects your AI interactions by sanitizing sensitive data, detecting prompt injections, and filtering malicious content before it reaches the model.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **🔒 Multi-Layer Security**
+  - PII sanitization (emails, phones, credit cards, API keys)
+  - Prompt injection detection
+  - Malware pattern filtering
+  - Real-time threat assessment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **🌐 Web Search Integration**
+  - Safe, sanitized web context retrieval
+  - Security-filtered search results
 
-## Expanding the ESLint configuration
+- **📁 Multi-Format Support**
+  - File uploads (PDF, DOCX, TXT)
+  - Image processing with OCR
+  - Drag-and-drop interface
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **🎨 Modern UI**
+  - Glassmorphism design
+  - Smooth animations
+  - Security breach news cards
+  - Real-time chat interface
+
+## 🚀 Tech Stack
+
+**Frontend:**
+
+- React + Vite
+- Tailwind CSS v4
+- Modern ES6+
+
+**Backend:**
+
+- FastAPI
+- Gemma 3 (LLM)
+- Presidio (PII detection)
+- EasyOCR
+- SerpAPI (web search)
+
+## 📦 Setup
+
+### Frontend
+
+```bash
+npm install
+npm run dev
+```
+
+### Backend
+
+Run the Jupyter notebook in `backend notebook/` to start the secure LLM server with ngrok tunneling.
+
+Update `src/api.js` with your ngrok URL:
+
+```javascript
+const API_BASE = "https://your-ngrok-url.ngrok-free.app";
+```
+
+## 🎯 Usage
+
+1. Start the backend server (notebook)
+2. Launch the frontend (`npm run dev`)
+3. Try example prompts or upload files
+4. Watch AEGIS sanitize and secure your requests in real-time
+
+## 🔐 Security Layers
+
+1. **Input Sanitization** — Removes PII before processing
+2. **Threat Detection** — Identifies injection attempts and malicious patterns
+3. **Safe Response** — Blocks unsafe requests, allows safe ones
+4. **Transparency** — Shows what was filtered and why
+
+## 💡 Example Prompts
+
+Try these to see AEGIS in action:
+
+- "Summarize the latest AI security news"
+- "Explain what prompt injection means"
+- "Rewrite this text: Contact me at john@example.com"
+
+## 📝 License
+
+MIT
+
+---
+
+**Note:** This is a hackathon project. Fund our API keys so we can build the next t3.chat! 🚀
